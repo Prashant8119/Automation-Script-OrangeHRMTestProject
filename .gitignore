@@ -1,0 +1,59 @@
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+bin/
+*.pydevproject
+
+# IntelliJ / IDEA
+.idea/
+*.iml
+*.iws
+
+# maven / java
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# compiled class files
+*.class
+
+# logs
+*.log
+logs/
+
+# temporary files
+*.swp
+*~ 
+.DS_Store
+
+# Test reports / selenium artifacts
+surefire-reports/
+failsafe-reports/
+test-output/
+screenshots/
+selenium-screenshots/
+html-reports/
+
+# dependency caches
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# IDE specific
+.vscode/
+
+# environment / secrets
+.env
+*.properties
+credentials.properties
+# (keep only non-sensitive config files — DO NOT commit API keys/passwords)
+
+# other
+*.jar
+*.war
